@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+venv/
+.venv/
+env/
+
+# 环境变量
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 项目数据
+backend/uploads/
+backend/output/
+backend/cache/
+backend/logs/
+*.log
+
+# 前端
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Docker
+docker/data/
